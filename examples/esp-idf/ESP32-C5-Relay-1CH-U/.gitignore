@@ -1,0 +1,8 @@
+build/
+managed_components/
+.vscode/
+.clangd
+sdkconfig.old
+__pycache__/
+*.pyc
+*.log
